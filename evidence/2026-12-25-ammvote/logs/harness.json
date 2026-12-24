@@ -1,0 +1,249 @@
+{
+  "cases": [
+    {
+      "case": "tx_format_type38_delegatable_required_fields",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_universal_only_mask",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_amm_off_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "fix_universal_number_off_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "both_features_on_reaches_preflight",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "ltamm_object_fields_vote_slots_optional",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "base_fee_default_plus_signers",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "vote_constants",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_same_issue_bad_tokens",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_same_currency_diff_issuer_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_bad_currency_asset1",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_bad_currency_asset2",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_xrp_nonzero_issuer_bad_issuer",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_xrp_zero_issuer_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_pair_checked_before_fee",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_trading_fee_1000_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_trading_fee_1001_bad_fee",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_trading_fee_zero_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_no_amm_ter_no_amm",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_empty_pool_tec_amm_empty",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_empty_checked_before_voter_holds",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_voter_zero_invalid_tokens",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_voter_no_line_invalid_tokens",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_voter_frozen_invalid_tokens",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_lp_voter_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_missing_amm_internal_no_sandbox",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_existing_voter_updates_fee_and_weight",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_zero_holder_entry_dropped",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_new_voter_appended_below_max",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_zero_drop_frees_full_slot",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_full_replace_greater_tokens",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_full_replace_equal_tokens_higher_fee",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_full_equal_tokens_equal_fee_not_added_success",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_full_equal_tokens_lower_fee_not_added",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_full_smaller_tokens_not_added_refresh_success",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_min_tie_smaller_fee_replaced",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_min_tie_smaller_account_replaced",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_weighted_fee_by_tokens",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_fee_truncates",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_zero_fee_entry_absent_denominator_counts",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_all_zero_fees_trading_and_discounted_absent",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_existing_voter_zero_fee_absent",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_discounted_fee_tenth",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_discounted_fee_truncates",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_small_fee_discounted_absent",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_no_auction_slot_trading_fee_set",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_vote_weight_truncates",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_sole_voter_full_weight",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "c3a2ebdd423a5257220b7e08c75806bdf73f4a073cfef0a8ec47ca4d83011164",
+  "overall_pass": true,
+  "passed": 48,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 48
+}
